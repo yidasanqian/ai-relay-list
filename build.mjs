@@ -575,7 +575,7 @@ ${groupAlternates(group)}
 </urlset>
 `;
 
-// 此文件是项目镜像，生效的 /robots.txt 由 jliushi.github.io 根仓库维护。
+// 此文件是项目镜像，生效的 /robots.txt 由根仓库维护。
 const agents = [
   "OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot",
   "Claude-User", "PerplexityBot", "Perplexity-User", "DuckAssistBot", "Applebot",

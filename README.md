@@ -7,8 +7,7 @@
 **页面：https://yidasanqian.github.io/ai-relay-list/**
 **配置教程（Claude Code / Codex 从拿 key 到跑通 + 避坑）：https://yidasanqian.github.io/ai-relay-list/guide.html**
 
-零构建依赖、纯静态、无服务器。仿 [ijry/ai-switch](https://github.com/ijry/ai-switch)
-的 relay 页用原生 HTML/CSS/JS 重写（原项目 MIT 许可）。
+零构建依赖、纯静态、无服务器。仿 ai-switch 的 relay 页用原生 HTML/CSS/JS 重写（原项目 MIT 许可）。
 
 ## 清单
 

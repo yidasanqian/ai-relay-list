@@ -21,7 +21,7 @@ async function fetchJson(url) {
     const res = await fetch(url, {
       redirect: "follow",
       signal: AbortSignal.timeout(TIMEOUT_MS),
-      headers: { "User-Agent": "ai-relay-health-check/1.0 (+https://github.com/jliushi/ai-relay)" },
+      headers: { "User-Agent": "ai-relay-health-check/1.0 (+https://github.com/yidasanqian/ai-relay-list)" },
     });
     if (!res.ok) return null;
     const text = await res.text();
@@ -50,7 +50,7 @@ async function probeRelay(relay, checkedDate) {
     const res = await fetch(relay.aff, {
       redirect: "follow",
       signal: AbortSignal.timeout(TIMEOUT_MS),
-      headers: { "User-Agent": "ai-relay-health-check/1.0 (+https://github.com/jliushi/ai-relay)" },
+      headers: { "User-Agent": "ai-relay-health-check/1.0 (+https://github.com/yidasanqian/ai-relay-list)" },
     });
     result.httpStatus = res.status;
     result.latencyMs = Date.now() - started;
