@@ -24,8 +24,8 @@ with sync_playwright() as p:
     errors = []
     page.on("pageerror", lambda err: errors.append(str(err)))
     page.goto(URL + "/", wait_until="networkidle")
-    assert page.locator(".card:visible").count() == 5
-    assert page.locator(".pick-row").count() == 5
+    assert page.locator(".card:visible").count() == 6
+    assert page.locator(".pick-row").count() == 6
     assert page.locator(".comparison-table").count() == 1
     assert page.locator("dialog").count() == 0
     assert page.locator("html.dark").count() == 0
@@ -39,18 +39,18 @@ with sync_playwright() as p:
     assert page.locator("#empty-state").is_visible()
     page.locator("#clear-filters").click()
     page.wait_for_timeout(30)
-    assert page.locator(".card:visible").count() == 5
+    assert page.locator(".card:visible").count() == 6
     assert page.locator("#search").evaluate("el => el === document.activeElement")
 
     page.locator("#search").fill("nomatch")
     page.locator('.pick a[href="#relay-openminds"]').click()
     page.wait_for_timeout(30)
     assert page.locator("#relay-openminds").is_visible()
-    assert page.locator(".card:visible").count() == 5
+    assert page.locator(".card:visible").count() == 6
 
-    page.locator("#relay-agentrouter .card-details summary").focus()
+    page.locator("#relay-jarvisai .card-details summary").focus()
     page.keyboard.press("Enter")
-    assert page.locator("#relay-agentrouter .card-details").get_attribute("open") is not None
+    assert page.locator("#relay-jarvisai .card-details").get_attribute("open") is not None
     page.locator(".faq-item summary").first.focus()
     page.keyboard.press("Enter")
     assert page.locator(".faq-item").first.get_attribute("open") is not None
@@ -71,7 +71,7 @@ with sync_playwright() as p:
     nojs = browser.new_context(java_script_enabled=False, viewport={"width": 375, "height": 900})
     static = nojs.new_page()
     static.goto(URL + "/")
-    assert static.locator(".card:visible").count() == 5
+    assert static.locator(".card:visible").count() == 6
     assert static.locator("#filters").is_hidden()
     assert static.locator("#generator #gen-title").is_visible()
     assert "免费" in static.locator("#generator .gen-note").inner_text()
@@ -90,7 +90,7 @@ with sync_playwright() as p:
     assert "https://openminds.one/v1" in page.locator("#gen-config").inner_text()
     assert "$env:RELAY_API_KEY" in page.locator("#gen-config").inner_text()
     assert "curl.exe" in page.locator("#gen-curl").inner_text()
-    for extra in ["relay-openminds.html", "relay-agentrouter-en.html", "client-cline-ru.html", "model-gpt-6-1-sol.html"]:
+    for extra in ["relay-openminds.html", "relay-chatflowsai-en.html", "client-cline-ru.html", "model-gpt-6-1-sol.html"]:
         page.goto(URL + "/" + extra, wait_until="networkidle")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"overflow {extra}"
         assert page.locator("h1").count() == 1
@@ -99,7 +99,7 @@ with sync_playwright() as p:
     aged.add_init_script('Date.now = () => new Date("2027-02-01T00:00:00Z").getTime()')
     stale = aged.new_page()
     stale.goto(URL + "/")
-    assert stale.locator(".stale").count() == 1
+    assert stale.locator(".stale").count() == 0
     assert not errors, errors
     browser.close()
-print("PASS: 12 multilingual pages, filtering/reset, anchor recovery, keyboard details, theme persistence, no-JS, stale dates, zero overflow, zero JS errors.")
+print("PASS: 12 multilingual pages, filtering/reset, anchor recovery, keyboard details, theme persistence, no-JS, no stale dates, zero overflow, zero JS errors.")

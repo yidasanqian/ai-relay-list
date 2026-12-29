@@ -1,6 +1,6 @@
 /* ===========================================================================
    自动生成的高意图长尾页面矩阵（全部提供 zh / en / ru 三语，互指 hreflang）：
-   - 单站详情页：relay-<id>.html / -en.html / -ru.html（5 × 3 = 15 页）
+   - 单站详情页：relay-<id>.html / -en.html / -ru.html（每站 3 页）
    - 客户端接入页：client-<slug>.html / -en.html / -ru.html（4 × 3 = 12 页）
    - 模型可用对比页：model-<slug>.html / -en.html / -ru.html（3 × 3 = 9 页）
    全部从 data.js + status.json 自动派生，改站点数据或跑每日检测后会自动同步。
@@ -211,7 +211,7 @@ function clientGroups(modified) {
       slug: "cline",
       zh: {
         title: "Cline / Roo Code 接 AI 公益站配置教程：Base URL、模型名与 404 排查",
-        description: "手把手教你把 AgentRouter、ChatflowsAI、OmniAI、12ZX API、OpenMinds 等 AI 公益站的免费 API 额度接入 VS Code 插件 Cline 和 Roo Code，附 OpenAI Compatible 设置和常见报错修复。",
+        description: "手把手教你把 ChatflowsAI、OmniAI、12ZX API、OpenMinds 等 AI 公益站的免费 API 额度接入 VS Code 插件 Cline 和 Roo Code，附 OpenAI Compatible 设置和常见报错修复。",
         keywords: ["Cline 公益站", "Roo Code 中转站", "Cline 自定义 API", "Cline Base URL", "VS Code AI 免费 API"],
         eyebrow: "客户端接入",
         breadcrumb: "Cline / Roo Code",
@@ -306,7 +306,7 @@ function clientGroups(modified) {
         outro: '需要其它客户端配置？打开<a href="./#generator">一键配置生成器</a>或返回<a href="./#stations">站点清单</a>。',
         sections: [
           { h: "一、设置步骤", list: ["打开 Cursor Settings → Models。", "添加自定义模型名（与站点控制台显示的模型 ID 完全一致）。", "填入 API Key，开启 Override OpenAI Base URL，填写 https://<站点地址>/v1。", "点击 Verify 测试连通性；如验证失败，检查是否漏了 /v1 或站点是否要求特定客户端头。"] },
-          { h: "二、注意事项", list: ["部分 Cursor 专属功能（如 Tab 补全）不走自定义 OpenAI Key，只有 Chat / Agent 支持。", "AgentRouter 公告注明支持 cursor；其他站点兼容性以实际测试为准。", "不要在涉密仓库中使用第三方中转。"] },
+          { h: "二、注意事项", list: ["部分 Cursor 专属功能（如 Tab 补全）不走自定义 OpenAI Key，只有 Chat / Agent 支持。", "各站点对 Cursor 的兼容性以实际测试为准。", "不要在涉密仓库中使用第三方中转。"] },
         ],
       },
       en: {
@@ -319,7 +319,7 @@ function clientGroups(modified) {
         outro: 'Build configs quickly with the <a href="index-en.html#generator">config generator</a> or check the <a href="index-en.html#stations">relay directory</a>.',
         sections: [
           { h: "1. Setup steps", list: ["Open Cursor Settings → Models.", "Add your exact custom model ID from the relay dashboard.", "Paste your API Key, enable Override OpenAI Base URL, and enter https://<station-host>/v1.", "Click Verify; if it fails, double-check the /v1 suffix and model permissions."] },
-          { h: "2. Notes", list: ["Custom keys cover Chat/Agent flows, not built-in Tab autocomplete.", "AgentRouter lists cursor among its supported clients; test other relays individually.", "Keep confidential repos off third-party relays."] },
+          { h: "2. Notes", list: ["Custom keys cover Chat/Agent flows, not built-in Tab autocomplete.", "Test each relay with Cursor individually.", "Keep confidential repos off third-party relays."] },
         ],
       },
       ru: {
@@ -332,7 +332,7 @@ function clientGroups(modified) {
         outro: 'Соберите конфиг в <a href="index-ru.html#generator">генераторе</a> или выберите сервис в <a href="index-ru.html#stations">каталоге</a>.',
         sections: [
           { h: "1. Шаги настройки", list: ["Откройте Cursor Settings → Models.", "Добавьте точный ID модели из панели сервиса.", "Вставьте API Key, включите Override OpenAI Base URL и укажите https://<station-host>/v1.", "Нажмите Verify; при ошибке проверьте суффикс /v1 и права ключа."] },
-          { h: "2. Важно знать", list: ["Свой ключ работает для Chat/Agent, но не для встроенного Tab-автодополнения.", "AgentRouter указывает cursor среди поддерживаемых клиентов; остальные сервисы проверяйте отдельно.", "Не подключайте приватные рабочие репозитории к сторонним прокси."] },
+          { h: "2. Важно знать", list: ["Свой ключ работает для Chat/Agent, но не для встроенного Tab-автодополнения.", "Проверяйте каждый сервис в Cursor отдельно.", "Не подключайте приватные рабочие репозитории к сторонним прокси."] },
         ],
       },
     },

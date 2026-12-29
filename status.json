@@ -2,32 +2,6 @@
   "checkedAt": "2026-12-29T08:25:07.288Z",
   "checkedDate": "2026-12-29",
   "stations": {
-    "agentrouter": {
-      "host": "agentrouter.org",
-      "reachable": true,
-      "httpStatus": 200,
-      "latencyMs": 1261,
-      "registrationOpen": null,
-      "checkinEnabled": null,
-      "apiType": null,
-      "error": null,
-      "uptime30d": 100,
-      "avgLatencyMs": 2056,
-      "history": [
-        {
-          "date": "2026-12-20",
-          "reachable": true,
-          "httpStatus": 200,
-          "latencyMs": 2851
-        },
-        {
-          "date": "2026-12-29",
-          "reachable": true,
-          "httpStatus": 200,
-          "latencyMs": 1261
-        }
-      ]
-    },
     "chatflowsai": {
       "host": "ai.chatflowsai.com",
       "reachable": true,

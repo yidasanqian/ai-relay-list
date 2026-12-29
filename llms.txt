@@ -44,7 +44,6 @@
 
 ## 单站详情
 
-- [AgentRouter](https://yidasanqian.github.io/ai-relay-list/relay-agentrouter.html)
 - [ChatflowsAI](https://yidasanqian.github.io/ai-relay-list/relay-chatflowsai.html)
 - [OmniAI](https://yidasanqian.github.io/ai-relay-list/relay-omniai.html)
 - [12ZX API](https://yidasanqian.github.io/ai-relay-list/relay-12zx.html)
@@ -72,34 +71,16 @@
 
 部分注册链接含邀请参数，卡片页脚已标注。
 
-## 站点清单（共 7 个）
+## 站点清单（共 6 个）
 
 | 站点 | 域名 | 额度与签到 | 记录中的模型 | 注册条件 | 连通检测 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- |
-| AgentRouter | agentrouter.org | 注册即得 $100 额度 | gpt-6-astra, opus 5.5, deepseek v4.1 flash | 用 2026 年前注册的 GitHub 老账号 | HTTP 200 · 1261 ms (2026-12-29) | 2026-12-20 |
 | ChatflowsAI | ai.chatflowsai.com | 注册送 $200 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6 Astra | 需邀请码，或用 Telegram 登录建号 | HTTP 200 · 154 ms (2026-12-29) | 2026-12-20 |
 | OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 需邀请码（Telegram 官方机器人领取） | HTTP 200 · 176 ms (2026-12-29) | 2026-12-20 |
 | 12ZX API | api.12zx.net | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 主站邮箱注册（需邮箱验证） | HTTP 200 · 464 ms (2026-12-29) | 2026-12-20 |
 | OpenMinds | openminds.one | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 188 ms (2026-12-29) | 2026-12-20 |
 | FreeGG | freegg.app | GitHub 注册即得 $70 额度 · 每日自动补齐 | gpt-6.1-sol | GitHub 登录注册 |  | 2026-12-29 |
 | JarvisAI | jarvisai.to | 邮箱注册 · 每日签到领额度 | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | 邮箱注册（需邮箱验证码，邀请码可选） |  | 2026-12-29 |
-
-### AgentRouter 公益站
-
-- 状态：列入实测清单；以实测日期与当前公告为准
-- 域名：agentrouter.org
-- 工具接入：Claude Code、Codex 都能用
-- 注册条件：用 2026 年前注册的 GitHub 老账号
-- 倍率：1x 倍率
-- 注册赠额：注册即得 $100 额度
-- 邀请奖励：每邀请一位新用户：新用户获得 $50 额度；邀请人奖励以控制台显示为准（实测为 $0）。
-- 记录中的模型：gpt-6-astra、opus 5.5、deepseek v4.1 flash
-- 实测：用 2026 年之前注册的 GitHub 老账号注册通过。
-- 实测日期：2026-10-10
-- 更新日期：2026-12-20
-- 连通检测：HTTP 200 · 1261 ms（2026-12-29）
-- 须知：不需要加群，注册完就能用；使用 GitHub 账号注册
-- 使用提示：拉取模型列表可能失败。取不到就从站点的模型列表里复制原始字符串手填，大小写和连字符别自己改。；每日签到需要重新登录一次，可领 25 额度。
 
 ### ChatflowsAI 公益站
 
@@ -219,11 +200,11 @@ wire_api = "chat"
 
 ### 哪些公益站支持新账号注册和每日签到领额度？
 
-ChatflowsAI 和 OmniAI 开放新账号注册且支持每日签到（同时分别标注注册送 $200 / $1000）；12ZX API 与 OpenMinds 也支持新账号注册和每日签到（需邮箱验证与人机验证）。AgentRouter 要求 2026 年前注册的 GitHub 老账号，每日重登可签到领 25 额度。
+ChatflowsAI 和 OmniAI 开放新账号注册且支持每日签到（同时分别标注注册送 $200 / $1000）；12ZX API 与 OpenMinds 也支持新账号注册和每日签到（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册、每日签到领额度。
 
 ### 这么多公益站，到底该挑哪个？
 
-先排除不符合自己账号和工具条件的站：AgentRouter 需要 2026 年前注册的 GitHub 老账号，Claude Code 和 Codex 都能接；ChatflowsAI、OmniAI、12ZX API、OpenMinds 新账号可注册，标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益、每天签到送 $100 额度。
+先看注册条件和工具：ChatflowsAI、OmniAI 需邀请码或用 Telegram 建号，12ZX API、OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 ChatflowsAI、OmniAI、12ZX API、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益、每天签到送 $100 额度。
 
 ### AI 公益站是什么？和官方 API 有什么区别？
 

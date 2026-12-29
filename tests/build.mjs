@@ -34,12 +34,13 @@ assert.ok(read("index-zh.html").includes('http-equiv="refresh"'), "old zh URL re
 
 // 首屏主按钮直达第一个可用站，且带统计属性
 const live = RELAYS.filter(relay => !relay.unavailable && Boolean(relay.verifiedAt));
+const heroRelays = live.length ? live : RELAYS.filter(relay => !relay.unavailable);
 const hero = html.match(/<a class="btn-hero"[^>]*>/)?.[0] ?? "";
-assert.ok(hero.includes(`href="${esc(live[0].aff)}"`), "hero button points at first live relay");
+assert.ok(hero.includes(`href="${esc(heroRelays[0].aff)}"`), "hero button points at first live relay");
 assert.ok(hero.includes('data-umami-event="register"'));
 // 第一个站对账号有门槛时，必须给出新账号可用的备选
-if (!live[0].newAccountOk) {
-  const alt = RELAYS.find(relay => !relay.unavailable && relay !== live[0] && relay.newAccountOk);
+if (!heroRelays[0].newAccountOk) {
+  const alt = RELAYS.find(relay => !relay.unavailable && relay !== heroRelays[0] && relay.newAccountOk);
   assert.ok(alt, "need a new-account-friendly alternative");
   assert.ok(/<p class="hero-alt">[\s\S]*?<\/p>/.exec(html)[0].includes(esc(alt.aff)));
 }
@@ -139,7 +140,7 @@ for (const relay of RELAYS) {
 }
 for (const step of SETUP.steps) assert.ok(html.includes(esc(step.code)), "Preserve API setup code verbatim");
 for (const section of GUIDE.sections.filter(section => section.code)) assert.ok(read(GUIDE.slug).includes(esc(section.code)));
-assert.equal((sitemap.match(/<loc>/g) || []).length, 54);
+assert.equal((sitemap.match(/<loc>/g) || []).length, 51);
 assert.ok(read("feed.xml").includes("<rss version=\"2.0\""), "RSS feed generated");
 for (const g of SUBPAGE_GROUPS) {
   for (const [lang, page] of Object.entries(g.pages)) {

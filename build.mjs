@@ -105,6 +105,10 @@ const rankRelays = () => RELAYS.map(relayCredit);
 /* H1 第二行跟着数据走：站点增减、赠额变化都不用改文案。只数可用的站。 */
 function heroSub() {
   const live = liveRelays;
+  if (!live.length) {
+    const listed = RELAYS.filter((r) => !r.unavailable).length;
+    return tr(`${listed} 个公益站`, `${listed} AI relays`, `${listed} AI-прокси`);
+  }
   const enUnit = live.length === 1 ? "relay" : "relays";
   const ruCount = `${live.length} ${ruPlural(live.length, "доступный сервис", "доступных сервиса", "доступных сервисов")}`;
   const credits = live.map((r) => relayCredit(r).credit).filter((c) => c !== null);
@@ -155,7 +159,7 @@ function cardHTML(r, i) {
     ? `<span class="cta" aria-disabled="true">不可用</span>`
     : `<a class="cta" ${registerAttrs(r, "card")}>${esc(credit === null || r.creditLabel ? tr(`注册 ${shortName(r)}`, `Register ${shortName(r)}`, `Регистрация: ${shortName(r)}`) : tr(`领 ${money(credit)} · 注册 ${shortName(r)}`, `Get ${money(credit)} · Register ${shortName(r)}`, `Получить ${money(credit)} · ${shortName(r)}`))} <span aria-hidden="true">↗</span></a>`;
   const footerNote = paid ? "邀请链接 · 注册可能给邀请人带来额度" : "不含邀请参数";
-  return `        <li class="card${r.unavailable ? " unavailable" : r.id === "agentrouter" ? " featured" : ""}" id="relay-${esc(r.id)}" data-verified="${esc(r.verifiedAt || "")}" data-models="${esc(JSON.stringify(r.models))}">
+  return `        <li class="card${r.unavailable ? " unavailable" : ""}" id="relay-${esc(r.id)}" data-verified="${esc(r.verifiedAt || "")}" data-models="${esc(JSON.stringify(r.models))}">
           <div class="card-main">
             <header class="card-head"><div><h3 class="name">${esc(r.name)}</h3><p class="host">${esc(r.host)}</p></div><span class="card-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span></header>
 ${r.fit && !r.unavailable ? `            <p class="card-fit">${esc(r.fit)}</p>` : ""}
@@ -190,7 +194,7 @@ function pickRowHTML({ r, mult, credit }, i) {
     : `<a class="pick-cta" ${registerAttrs(r, "pick")}>${esc(cta)} <span aria-hidden="true">↗</span></a>`;
   const creditSub = r.creditLabel ? r.creditLabel : rate ? `注册送 · ${rate}` : "注册送";
   const condition = r.unavailable ? "不可用 · 以下为历史记录" : r.fit || r.eligibility;
-  return `          <li class="pick-row${r.unavailable ? " unavailable" : r.id === "agentrouter" ? " featured" : ""}">
+  return `          <li class="pick-row${r.unavailable ? " unavailable" : ""}">
             <span class="pick-rank" aria-hidden="true">${i + 1}</span>
             <div class="pick-info">
               <h3 class="pick-name"><a href="#relay-${esc(r.id)}">${esc(shortName(r))}</a><span class="pick-host">${esc(r.host)}</span></h3>
@@ -227,7 +231,7 @@ ${rows(listed, 0)}
 
 /* 首屏主按钮：直达排第一的可用站。第一名对账号有门槛时，再给一个「新账号可用」的备选。 */
 function heroCtaHTML() {
-  const live = liveRelays;
+  const live = liveRelays.length ? liveRelays : RELAYS.filter((r) => !r.unavailable);
   const main = live[0];
   if (!main) return "";
   const { credit } = relayCredit(main);
