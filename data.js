@@ -85,7 +85,7 @@ export const SITE = {
      页面里的「注册」按钮仍带着 data-umami-event 属性，填上之后才会开始计数。 */
   umamiId: "",
 
-  googleVerification: "",
+  googleVerification: "BojI3mRUhAm5kIIz9A_TP6Ghy4TAFjD8uwkzELvZv1c",
   baiduVerification: "",
 };
 
