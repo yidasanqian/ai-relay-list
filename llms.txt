@@ -49,6 +49,8 @@
 - [OmniAI](https://yidasanqian.github.io/ai-relay-list/relay-omniai.html)
 - [12ZX API](https://yidasanqian.github.io/ai-relay-list/relay-12zx.html)
 - [OpenMinds](https://yidasanqian.github.io/ai-relay-list/relay-openminds.html)
+- [FreeGG](https://yidasanqian.github.io/ai-relay-list/relay-freegg.html)
+- [JarvisAI](https://yidasanqian.github.io/ai-relay-list/relay-jarvisai.html)
 
 ## 模型对比
 
@@ -70,7 +72,7 @@
 
 部分注册链接含邀请参数，卡片页脚已标注。
 
-## 站点清单（共 5 个）
+## 站点清单（共 7 个）
 
 | 站点 | 域名 | 额度与签到 | 记录中的模型 | 注册条件 | 连通检测 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -79,6 +81,8 @@
 | OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 需邀请码（Telegram 官方机器人领取） | HTTP 200 · 176 ms (2026-12-29) | 2026-12-20 |
 | 12ZX API | api.12zx.net | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 主站邮箱注册（需邮箱验证） | HTTP 200 · 464 ms (2026-12-29) | 2026-12-20 |
 | OpenMinds | openminds.one | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 188 ms (2026-12-29) | 2026-12-20 |
+| FreeGG | freegg.app | GitHub 注册即得 $70 额度 · 每日自动补齐 | gpt-6.1-sol | GitHub 登录注册 |  | 2026-12-29 |
+| JarvisAI | jarvisai.to | 邮箱注册 · 每日签到领额度 | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | 邮箱注册（需邮箱验证码，邀请码可选） |  | 2026-12-29 |
 
 ### AgentRouter 公益站
 
@@ -141,6 +145,28 @@
 - 连通检测：HTTP 200 · 188 ms · 开放注册（2026-12-29）
 - 须知：完全公益；每天签到送 $100 额度；需常用邮箱验证和人机验证；站点协议允许将授权的请求与结果用于模型训练及商业化，请勿提交敏感内容
 - 使用提示：接口地址为 https://openminds.one/v1；会话上下文上限 32 万 token，站内提供 Codex 自动压缩教程。
+
+### FreeGG 公益站
+
+- 状态：列入站点清单
+- 域名：freegg.app
+- 注册条件：GitHub 登录注册
+- 注册赠额：GitHub 注册即得 $70 额度 · 每日自动补齐
+- 邀请奖励：通过邀请链接注册，双方各得 $20 额度。
+- 记录中的模型：gpt-6.1-sol
+- 更新日期：2026-12-29
+- 须知：无手动签到：余额不足时次日自动补齐（新用户邀请注册补至 $20，老用户补至 $50）；邀请人数越多，每日用量上限越高；接口地址 https://freegg.app/v1，兼容 OpenAI 与 Anthropic 端点
+
+### JarvisAI 公益站
+
+- 状态：列入站点清单
+- 域名：jarvisai.to
+- 注册条件：邮箱注册（需邮箱验证码，邀请码可选）
+- 注册赠额：邮箱注册 · 每日签到领额度
+- 邀请奖励：好友通过链接注册并完成首次签到，双方各得 $200；好友首次充值后邀请人再得 $200。
+- 记录中的模型：gpt-5.6-sol、gpt-5.6-terra、gpt-5.6-luna
+- 更新日期：2026-12-29
+- 须知：每日签到基础 $10，连签每日 +$2、上限 +$40，最高 $50/天；另有战甲补给箱：当日消耗达标可开箱领额度；接口地址 https://jarvisai.to/v1，站内提供 Codex 配置教程
 
 ## 配置方法
 

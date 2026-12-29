@@ -27,7 +27,7 @@ export const SITE = {
   // 标题突出具体用途与关键检索词；日期与在线状态由构建和每日自动检测更新。
   title: "AI 公益站清单：免费 API 额度、每日签到与 Claude Code / Codex 一键配置",
   description:
-    "免外卡可用！汇总 AgentRouter、ChatflowsAI、OmniAI、12ZX API、OpenMinds 5 个 AI 公益站的注册赠额、每日签到 $100、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
+    "免外卡可用！汇总 AgentRouter、ChatflowsAI、OmniAI、12ZX API、OpenMinds、FreeGG、JarvisAI 7 个 AI 公益站的注册赠额、每日签到 $100、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
   keywords: [
     "公益站",
     "公益站大全",
@@ -60,6 +60,8 @@ export const SITE = {
     "OmniAI",
     "12ZX API",
     "OpenMinds",
+    "FreeGG",
+    "JarvisAI",
     "GPT-6.1 Sol",
     "GPT-6.3 Astra",
     "GPT-6 Astra",
@@ -189,6 +191,34 @@ export const RELAYS = [
     updatedAt: "2026-12-20",
   },
 
+  {
+    id: "freegg",
+    name: "FreeGG 公益站",
+    host: "freegg.app",
+    aff: "https://freegg.app/sign-up?aff=ID9j",
+    signup: "GitHub 注册即得 $70 额度 · 每日自动补齐",
+    invite: "通过邀请链接注册，双方各得 $20 额度。",
+    models: ["gpt-6.1-sol"],
+    eligibility: "GitHub 登录注册",
+    newAccountOk: true,
+    fit: "适合有 GitHub 账号、想免签到自动补额度的人",
+    notes: ["无手动签到：余额不足时次日自动补齐（新用户邀请注册补至 $20，老用户补至 $50）", "邀请人数越多，每日用量上限越高", "接口地址 https://freegg.app/v1，兼容 OpenAI 与 Anthropic 端点"],
+    updatedAt: "2026-12-29",
+  },
+  {
+    id: "jarvisai",
+    name: "JarvisAI 公益站",
+    host: "jarvisai.to",
+    aff: "https://jarvisai.to/register?aff=YHTXF6N3RVG7",
+    signup: "邮箱注册 · 每日签到领额度",
+    invite: "好友通过链接注册并完成首次签到，双方各得 $200；好友首次充值后邀请人再得 $200。",
+    models: ["gpt-5.6-sol", "gpt-5.6-terra", "gpt-5.6-luna"],
+    eligibility: "邮箱注册（需邮箱验证码，邀请码可选）",
+    newAccountOk: true,
+    fit: "适合想每天签到领额度、用 GPT-5.6 系列的人",
+    notes: ["每日签到基础 $10，连签每日 +$2、上限 +$40，最高 $50/天", "另有战甲补给箱：当日消耗达标可开箱领额度", "接口地址 https://jarvisai.to/v1，站内提供 Codex 配置教程"],
+    updatedAt: "2026-12-29",
+  },
 ];
 
 /* ---------------------------------------------------------------------------

@@ -1,6 +1,5 @@
 {
   "AI 公益站清单：免费 API 额度、每日签到与 Claude Code / Codex 一键配置": "AI Relay Directory: Free API Credits, Daily Check-In & Config Generator",
-  "免外卡可用！汇总 AgentRouter、ChatflowsAI、OmniAI、12ZX API、OpenMinds 5 个 AI 公益站的注册赠额、每日签到 $100、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。": "Compare 5 AI relays with free API credits, $100 daily check-in, GPT-6.1 Sol / GPT-6.3 Astra support, and daily uptime checks. Includes a config generator and guides for Claude Code, Codex, Cline, OpenCode, Cursor, and Gemini CLI.",
   "实测可用的 AI 公益站": "Available AI relays from test records",
   "在 Claude Code / Codex 中配置 AI 公益站": "Configure an AI relay in Claude Code or Codex",
   "AI 公益站": "AI relay",
@@ -201,5 +200,22 @@
   "需邀请码（Telegram 官方机器人领取）": "Invite code required (from the official Telegram bot)",
   "邀请码需向 Telegram 官方机器人领取（要加入官方频道和语言群）": "Get the invite code from the official Telegram bot (join its channel and a language group first)",
   "主站邮箱注册（需邮箱验证）": "Register by email on the main site (email verification required)",
-  "在主站 www.12zx.net 邮箱注册，需邮箱验证和人机验证；api 子站直接注册需邀请码": "Register by email at www.12zx.net with email verification and a human check; direct signup on the api subdomain needs an invite code"
+  "在主站 www.12zx.net 邮箱注册，需邮箱验证和人机验证；api 子站直接注册需邀请码": "Register by email at www.12zx.net with email verification and a human check; direct signup on the api subdomain needs an invite code",
+  "免外卡可用！汇总 AgentRouter、ChatflowsAI、OmniAI、12ZX API、OpenMinds、FreeGG、JarvisAI 7 个 AI 公益站的注册赠额、每日签到 $100、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。": "Compare 7 AI relays with free API credits, $100 daily check-in, GPT-6.1 Sol / GPT-6.3 Astra support, and daily uptime checks. Includes a config generator and guides for Claude Code, Codex, Cline, OpenCode, Cursor, and Gemini CLI.",
+  "FreeGG 公益站": "FreeGG",
+  "JarvisAI 公益站": "JarvisAI",
+  "GitHub 注册即得 $70 额度 · 每日自动补齐": "$70 credit on GitHub signup · daily auto top-up",
+  "通过邀请链接注册，双方各得 $20 额度。": "Register via referral link and both sides get $20 credit.",
+  "GitHub 登录注册": "Sign up with GitHub",
+  "适合有 GitHub 账号、想免签到自动补额度的人": "For GitHub users who want automatic daily top-ups without check-in",
+  "无手动签到：余额不足时次日自动补齐（新用户邀请注册补至 $20，老用户补至 $50）": "No manual check-in: balance auto-tops-up next day (to $20 for invited new users, $50 for existing users)",
+  "邀请人数越多，每日用量上限越高": "More invites raise your daily usage cap",
+  "接口地址 https://freegg.app/v1，兼容 OpenAI 与 Anthropic 端点": "API base https://freegg.app/v1, OpenAI- and Anthropic-compatible",
+  "邮箱注册 · 每日签到领额度": "Email signup · daily check-in credits",
+  "好友通过链接注册并完成首次签到，双方各得 $200；好友首次充值后邀请人再得 $200。": "When a friend registers via your link and checks in first time, both get $200; you get another $200 after their first top-up.",
+  "邮箱注册（需邮箱验证码，邀请码可选）": "Email signup (verification code required, invite code optional)",
+  "适合想每天签到领额度、用 GPT-5.6 系列的人": "For daily check-in credits and GPT-5.6 models",
+  "每日签到基础 $10，连签每日 +$2、上限 +$40，最高 $50/天": "Daily check-in base $10, +$2 per streak day up to +$40, max $50/day",
+  "另有战甲补给箱：当日消耗达标可开箱领额度": "Bonus supply boxes when daily spend hits thresholds",
+  "接口地址 https://jarvisai.to/v1，站内提供 Codex 配置教程": "API base https://jarvisai.to/v1, Codex setup guide on site"
 }
