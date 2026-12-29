@@ -16,7 +16,6 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ChatflowsAI 公益站](https://ai.chatflowsai.com/register?aff=YLK5JWV9LAUU) | 已收录 | `ai.chatflowsai.com` |  | 注册送 $200 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol、GPT-6.3 Astra、GPT-6 Astra | HTTP 200 · 154ms (2026-12-29) | 2026-12-20 |
 | [OmniAI 公益站](https://sub.omniai.cc/register?aff=722f60ad348a) | 已收录 | `sub.omniai.cc` |  | 注册送 $1000 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol、GPT-6.3 Astra、GPT-6.2 Astra | HTTP 200 · 176ms (2026-12-29) | 2026-12-20 |
-| [12ZX API 公益站](https://www.12zx.net/auth?mode=register&ref=NUGVTTJ4&via=main) | 已收录 | `api.12zx.net` |  | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol、GPT-6.3 Astra | HTTP 200 · 464ms (2026-12-29) | 2026-12-20 |
 | [OpenMinds 公益站](https://openminds.one/register?aff=VR99GEZCLZ46) | 已收录 | `openminds.one` |  | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol、GPT-6.3 Astra | HTTP 200 · 188ms (2026-12-29) | 2026-12-20 |
 | [FreeGG 公益站](https://freegg.app/sign-up?aff=ID9j) | 已收录 | `freegg.app` |  | GitHub 注册即得 $70 额度 · 每日自动补齐 | gpt-6.1-sol |  | 2026-12-29 |
 | [JarvisAI 公益站](https://jarvisai.to/register?aff=YHTXF6N3RVG7) | 已收录 | `jarvisai.to` |  | 邮箱注册 · 每日签到领额度 | gpt-5.6-sol、gpt-5.6-terra、gpt-5.6-luna |  | 2026-12-29 |

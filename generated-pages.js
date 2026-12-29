@@ -211,7 +211,7 @@ function clientGroups(modified) {
       slug: "cline",
       zh: {
         title: "Cline / Roo Code 接 AI 公益站配置教程：Base URL、模型名与 404 排查",
-        description: "手把手教你把 ChatflowsAI、OmniAI、12ZX API、OpenMinds 等 AI 公益站的免费 API 额度接入 VS Code 插件 Cline 和 Roo Code，附 OpenAI Compatible 设置和常见报错修复。",
+        description: "手把手教你把 ChatflowsAI、OmniAI、OpenMinds 等 AI 公益站的免费 API 额度接入 VS Code 插件 Cline 和 Roo Code，附 OpenAI Compatible 设置和常见报错修复。",
         keywords: ["Cline 公益站", "Roo Code 中转站", "Cline 自定义 API", "Cline Base URL", "VS Code AI 免费 API"],
         eyebrow: "客户端接入",
         breadcrumb: "Cline / Roo Code",

@@ -54,32 +54,6 @@
         }
       ]
     },
-    "12zx": {
-      "host": "api.12zx.net",
-      "reachable": true,
-      "httpStatus": 200,
-      "latencyMs": 464,
-      "registrationOpen": false,
-      "checkinEnabled": true,
-      "apiType": "new-api",
-      "error": null,
-      "uptime30d": 100,
-      "avgLatencyMs": 1758,
-      "history": [
-        {
-          "date": "2026-12-20",
-          "reachable": true,
-          "httpStatus": 200,
-          "latencyMs": 3051
-        },
-        {
-          "date": "2026-12-29",
-          "reachable": true,
-          "httpStatus": 200,
-          "latencyMs": 464
-        }
-      ]
-    },
     "openminds": {
       "host": "openminds.one",
       "reachable": true,

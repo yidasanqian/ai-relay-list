@@ -118,7 +118,7 @@ test("GEO summary, comparison table and multilingual metadata stay aligned", () 
     else assert.equal(wp.translationOfWork["@id"], SITE.url);
     assert.deepEqual(schema(html).find((node) => node["@type"] === "WebSite").inLanguage, ["zh-CN", "en", "ru"]);
   }
-  assert.equal(entries.length, 51, "sitemap has all 51 multilingual pages");
+  assert.equal(entries.length, 48, "sitemap has all 48 multilingual pages");
 });
 
 test("article navigation is visible and template files stay excluded", () => {

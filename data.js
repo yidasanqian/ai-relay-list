@@ -27,7 +27,7 @@ export const SITE = {
   // 标题突出具体用途与关键检索词；日期与在线状态由构建和每日自动检测更新。
   title: "AI 公益站清单：免费 API 额度、每日签到与 Claude Code / Codex 一键配置",
   description:
-    "免外卡可用！汇总 ChatflowsAI、OmniAI、12ZX API、OpenMinds、FreeGG、JarvisAI 6 个 AI 公益站的注册赠额、每日签到 $100、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
+    "免外卡可用！汇总 ChatflowsAI、OmniAI、OpenMinds、FreeGG、JarvisAI 5 个 AI 公益站的注册赠额、每日签到 $100、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
   keywords: [
     "公益站",
     "公益站大全",
@@ -57,7 +57,6 @@ export const SITE = {
     "每日签到 API 额度",
     "ChatflowsAI",
     "OmniAI",
-    "12ZX API",
     "OpenMinds",
     "FreeGG",
     "JarvisAI",
@@ -132,20 +131,6 @@ export const RELAYS = [
     newAccountOk: true,
     fit: "适合没有 GitHub 老账号、需要 GPT-6.1 Sol / GPT-6.3 Astra 的人",
     notes: ["完全公益", "每天签到送 $100 额度", "邀请码需向 Telegram 官方机器人领取（要加入官方频道和语言群）"],
-    updatedAt: "2026-12-20",
-  },
-  {
-    id: "12zx",
-    name: "12ZX API 公益站",
-    host: "api.12zx.net",
-    aff: "https://www.12zx.net/auth?mode=register&ref=NUGVTTJ4&via=main",
-    signup: "完全公益，每天签到送 $100 额度",
-    creditLabel: "每日签到",
-    models: ["GPT-6.1 Sol", "GPT-6.3 Astra"],
-    eligibility: "主站邮箱注册（需邮箱验证）",
-    newAccountOk: true,
-    fit: "适合需要 GPT-6.1 Sol / GPT-6.3 Astra、每天签到领额度的人",
-    notes: ["完全公益", "每天签到送 $100 额度", "在主站 www.12zx.net 邮箱注册，需邮箱验证和人机验证；api 子站直接注册需邀请码"],
     updatedAt: "2026-12-20",
   },
   {
@@ -283,15 +268,15 @@ export const RISKS = {
 export const FAQ = [
   {
     q: "GPT-6.1 Sol / GPT-6.3 Astra 在哪些公益站可用？",
-    a: "当前清单中，ChatflowsAI（ai.chatflowsai.com）、OmniAI（sub.omniai.cc）、12ZX API（api.12zx.net）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益、每天签到送 $100 额度。具体模型 ID 和可用时段以各站点控制台显示为准。",
+    a: "当前清单中，ChatflowsAI（ai.chatflowsai.com）、OmniAI（sub.omniai.cc）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益、每天签到送 $100 额度。具体模型 ID 和可用时段以各站点控制台显示为准。",
   },
   {
     q: "哪些公益站支持新账号注册和每日签到领额度？",
-    a: "ChatflowsAI 和 OmniAI 开放新账号注册且支持每日签到（同时分别标注注册送 $200 / $1000）；12ZX API 与 OpenMinds 也支持新账号注册和每日签到（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册、每日签到领额度。",
+    a: "ChatflowsAI 和 OmniAI 开放新账号注册且支持每日签到（同时分别标注注册送 $200 / $1000）；OpenMinds 也支持新账号注册和每日签到（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册、每日签到领额度。",
   },
   {
     q: "这么多公益站，到底该挑哪个？",
-    a: "先看注册条件和工具：ChatflowsAI、OmniAI 需邀请码或用 Telegram 建号，12ZX API、OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 ChatflowsAI、OmniAI、12ZX API、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益、每天签到送 $100 额度。",
+    a: "先看注册条件和工具：ChatflowsAI、OmniAI 需邀请码或用 Telegram 建号，OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 ChatflowsAI、OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益、每天签到送 $100 额度。",
   },
   {
     q: "AI 公益站是什么？和官方 API 有什么区别？",

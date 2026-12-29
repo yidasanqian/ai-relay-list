@@ -91,7 +91,6 @@ for (const relay of listed.filter(relay => !relay.verifiedAt)) {
 const englishClaims = {
   chatflowsai: "$200 signup credit · Free community relay, $100 daily check-in credit",
   omniai: "$1,000 signup credit · Free community relay, $100 daily check-in credit",
-  "12zx": "Free community relay · $100 daily check-in credit",
   openminds: "Free community relay · $100 daily check-in credit",
   freegg: "$70 credit on GitHub signup · daily auto top-up",
   jarvisai: "Email signup · daily check-in credits",
@@ -99,7 +98,6 @@ const englishClaims = {
 const russianClaims = {
   chatflowsai: "$200 при регистрации · Бесплатный сервис, $100 за ежедневный чек-ин",
   omniai: "$1,000 при регистрации · Бесплатный сервис, $100 за ежедневный чек-ин",
-  "12zx": "Бесплатный сервис · $100 за ежедневный чек-ин",
   openminds: "Бесплатный сервис · $100 за ежедневный чек-ин",
   freegg: "$70 при регистрации через GitHub · ежедневное автопополнение",
   jarvisai: "Регистрация по email · ежедневный чек-ин",
@@ -140,7 +138,7 @@ for (const relay of RELAYS) {
 }
 for (const step of SETUP.steps) assert.ok(html.includes(esc(step.code)), "Preserve API setup code verbatim");
 for (const section of GUIDE.sections.filter(section => section.code)) assert.ok(read(GUIDE.slug).includes(esc(section.code)));
-assert.equal((sitemap.match(/<loc>/g) || []).length, 51);
+assert.equal((sitemap.match(/<loc>/g) || []).length, 48);
 assert.ok(read("feed.xml").includes("<rss version=\"2.0\""), "RSS feed generated");
 for (const g of SUBPAGE_GROUPS) {
   for (const [lang, page] of Object.entries(g.pages)) {
