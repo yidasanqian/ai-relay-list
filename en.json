@@ -194,5 +194,12 @@
   "站点": "Station",
   "域名": "Host",
   "额度与签到": "Credits & check-in",
-  "更新日期": "Updated"
+  "更新日期": "Updated",
+  "每邀请一位新用户：新用户获得 $50 额度；邀请人奖励以控制台显示为准（实测为 $0）。": "Each referral gives the new user $50 credit; the referrer reward is whatever the console shows (measured at $0).",
+  "需邀请码，或用 Telegram 登录建号": "Invite code required, or sign up via Telegram",
+  "邮箱注册需邀请码；也可通过 Telegram 机器人建号后登录": "Email signup needs an invite code; you can also create an account via the Telegram bot",
+  "需邀请码（Telegram 官方机器人领取）": "Invite code required (from the official Telegram bot)",
+  "邀请码需向 Telegram 官方机器人领取（要加入官方频道和语言群）": "Get the invite code from the official Telegram bot (join its channel and a language group first)",
+  "主站邮箱注册（需邮箱验证）": "Register by email on the main site (email verification required)",
+  "在主站 www.12zx.net 邮箱注册，需邮箱验证和人机验证；api 子站直接注册需邀请码": "Register by email at www.12zx.net with email verification and a human check; direct signup on the api subdomain needs an invite code"
 }
