@@ -1,0 +1,15 @@
+# GitHub Pages serves the generated pages. Build inputs are not public pages.
+exclude:
+  - template.html
+  - data.js
+  - subpages.js
+  - generated-pages.js
+  - en.json
+  - ru.json
+  - build.mjs
+  - README.md
+  - tests
+  - scripts
+  - output
+  - .claude
+  - .playwright-cli

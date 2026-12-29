@@ -1,0 +1,17 @@
+# AI Relay Directory
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: Applebot
+Allow: /ai-relay-list/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yidasanqian.github.io/ai-relay-list/sitemap.xml

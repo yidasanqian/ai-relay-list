@@ -1,0 +1,281 @@
+# AI 公益站清单
+
+> 对比第三方 AI 中转站的注册条件、免费额度和模型记录，为 Claude Code、Codex 等客户端生成配置。
+
+## 怎么用
+
+1. 在清单按模型和注册条件筛选，查看检测日期和各站要求。
+2. 在配置生成器里选择站点、客户端、操作系统和模型。
+3. 复制配置，在自己的设备上填入 API Key。遇到报错时按状态码查阅排查指南。
+
+## 价格
+
+清单、配置生成器和教程均可免费使用，无付费套餐。第三方服务的赠额、签到和用量收费由各站决定。
+
+## 和主要替代品的区别
+
+- 官方 API 由模型厂商直接提供和计费。本站整理第三方入口与配置方法，API 请求由你选择的服务处理。
+- 普通链接导航侧重入口。这里还可以对照注册门槛、模型记录、最近 HTTP 检测结果和客户端配置样例。网页能访问不代表模型调用成功。
+
+## 核心页面
+
+- [AI 公益站清单](https://yidasanqian.github.io/ai-relay-list/)
+- [站点对比](https://yidasanqian.github.io/ai-relay-list/#stations)
+- [常见问题](https://yidasanqian.github.io/ai-relay-list/#faq)
+- [官方免费层](https://yidasanqian.github.io/ai-relay-list/#official-free)
+- [配置教程](https://yidasanqian.github.io/ai-relay-list/guide.html)
+- [公益站与官方 API 的区别](https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay.html)
+- [报错排查](https://yidasanqian.github.io/ai-relay-list/troubleshooting.html)
+- [English](https://yidasanqian.github.io/ai-relay-list/index-en.html)
+- [Русский](https://yidasanqian.github.io/ai-relay-list/index-ru.html)
+- [连通性记录](https://yidasanqian.github.io/ai-relay-list/status.json)
+- [RSS](https://yidasanqian.github.io/ai-relay-list/feed.xml)
+- [全部页面](https://yidasanqian.github.io/ai-relay-list/sitemap.xml)
+
+## 工具与接入教程
+
+- [一键配置生成器](https://yidasanqian.github.io/ai-relay-list/#generator)
+- [Config generator](https://yidasanqian.github.io/ai-relay-list/index-en.html#generator)
+- [Генератор конфигураций](https://yidasanqian.github.io/ai-relay-list/index-ru.html#generator)
+- [Cline / Roo Code](https://yidasanqian.github.io/ai-relay-list/client-cline.html)
+- [OpenCode](https://yidasanqian.github.io/ai-relay-list/client-opencode.html)
+- [Cursor](https://yidasanqian.github.io/ai-relay-list/client-cursor.html)
+- [Gemini CLI](https://yidasanqian.github.io/ai-relay-list/client-gemini-cli.html)
+
+## 单站详情
+
+- [AgentRouter](https://yidasanqian.github.io/ai-relay-list/relay-agentrouter.html)
+- [ChatflowsAI](https://yidasanqian.github.io/ai-relay-list/relay-chatflowsai.html)
+- [OmniAI](https://yidasanqian.github.io/ai-relay-list/relay-omniai.html)
+- [12ZX API](https://yidasanqian.github.io/ai-relay-list/relay-12zx.html)
+- [OpenMinds](https://yidasanqian.github.io/ai-relay-list/relay-openminds.html)
+
+## 模型对比
+
+- [GPT-6.1 Sol](https://yidasanqian.github.io/ai-relay-list/model-gpt-6-1-sol.html)
+- [GPT-6.3 Astra](https://yidasanqian.github.io/ai-relay-list/model-gpt-6-3-astra.html)
+- [DeepSeek V4.1 Flash / Opus 5.5](https://yidasanqian.github.io/ai-relay-list/model-deepseek-v4-1-flash.html)
+
+最近更新：2026-12-29
+最近连通检测：2026-12-29
+
+## 收录标准与免责
+
+收录只代表某个时间点实测能用，不构成任何形式的担保或推荐承诺。
+
+- **额度、倍率、邀请规则随时会变**：站点也可能限流或直接关停。实测记录超过三个月后，请以站点自己的公告为准。
+- **公益站能看到你发过去的全部请求内容**：涉密代码、生产环境凭据、客户数据不要经第三方中转，这跟用哪一家无关。
+- **公益站按「随时可能停」来规划**：别把它当主力，更别让它成为唯一的路。
+- **无法保证上游来源与模型一致性**：本站未持续审计上游渠道、模型路由或响应质量。模型名称与渠道声明不等于独立验证，不提供「绝不掺水」保证。
+
+部分注册链接含邀请参数，卡片页脚已标注。
+
+## 站点清单（共 5 个）
+
+| 站点 | 域名 | 额度与签到 | 记录中的模型 | 注册条件 | 连通检测 | 更新日期 |
+| --- | --- | --- | --- | --- | --- | --- |
+| AgentRouter | agentrouter.org | 注册即得 $100 额度 | gpt-6-astra, opus 5.5, deepseek v4.1 flash | 用 2026 年前注册的 GitHub 老账号 | HTTP 200 · 1261 ms (2026-12-29) | 2026-12-20 |
+| ChatflowsAI | ai.chatflowsai.com | 注册送 $200 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6 Astra | 注册即可用 | HTTP 200 · 154 ms (2026-12-29) | 2026-12-20 |
+| OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 注册即可用 | HTTP 200 · 176 ms (2026-12-29) | 2026-12-20 |
+| 12ZX API | api.12zx.net | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需邮箱验证） | HTTP 200 · 464 ms (2026-12-29) | 2026-12-20 |
+| OpenMinds | openminds.one | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 188 ms (2026-12-29) | 2026-12-20 |
+
+### AgentRouter 公益站
+
+- 状态：列入实测清单；以实测日期与当前公告为准
+- 域名：agentrouter.org
+- 工具接入：Claude Code、Codex 都能用
+- 注册条件：用 2026 年前注册的 GitHub 老账号
+- 倍率：1x 倍率
+- 注册赠额：注册即得 $100 额度
+- 邀请奖励：每邀请一位新用户：新用户获得 $50 额度，邀请人获得 $100 额度。
+- 记录中的模型：gpt-6-astra、opus 5.5、deepseek v4.1 flash
+- 实测：用 2026 年之前注册的 GitHub 老账号注册通过。
+- 实测日期：2026-10-10
+- 更新日期：2026-12-20
+- 连通检测：HTTP 200 · 1261 ms（2026-12-29）
+- 须知：不需要加群，注册完就能用；使用 GitHub 账号注册
+- 使用提示：拉取模型列表可能失败。取不到就从站点的模型列表里复制原始字符串手填，大小写和连字符别自己改。；每日签到需要重新登录一次，可领 25 额度。
+
+### ChatflowsAI 公益站
+
+- 状态：列入站点清单
+- 域名：ai.chatflowsai.com
+- 注册条件：注册即可用
+- 注册赠额：注册送 $200 · 完全公益，每天签到送 $100 额度
+- 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra、GPT-6 Astra
+- 更新日期：2026-12-20
+- 连通检测：HTTP 200 · 154 ms · 开放注册（2026-12-29）
+- 须知：完全公益；每天签到送 $100 额度；支持 Linux.do / Telegram 登录
+
+### OmniAI 公益站
+
+- 状态：列入站点清单
+- 域名：sub.omniai.cc
+- 注册条件：注册即可用
+- 注册赠额：注册送 $1000 · 完全公益，每天签到送 $100 额度
+- 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra、GPT-6.2 Astra
+- 更新日期：2026-12-20
+- 连通检测：HTTP 200 · 176 ms · 开放注册（2026-12-29）
+- 须知：完全公益；每天签到送 $100 额度
+
+### 12ZX API 公益站
+
+- 状态：列入站点清单
+- 域名：api.12zx.net
+- 注册条件：注册即可用（需邮箱验证）
+- 注册赠额：完全公益，每天签到送 $100 额度
+- 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra
+- 更新日期：2026-12-20
+- 连通检测：HTTP 200 · 464 ms（2026-12-29）
+- 须知：完全公益；每天签到送 $100 额度；需邮箱验证和人机验证
+
+### OpenMinds 公益站
+
+- 状态：列入站点清单
+- 域名：openminds.one
+- 注册条件：注册即可用（需常用邮箱验证）
+- 注册赠额：完全公益，每天签到送 $100 额度
+- 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra
+- 更新日期：2026-12-20
+- 连通检测：HTTP 200 · 188 ms · 开放注册（2026-12-29）
+- 须知：完全公益；每天签到送 $100 额度；需常用邮箱验证和人机验证；站点协议允许将授权的请求与结果用于模型训练及商业化，请勿提交敏感内容
+- 使用提示：接口地址为 https://openminds.one/v1；会话上下文上限 32 万 token，站内提供 Codex 自动压缩教程。
+
+## 配置方法
+
+拿到 key 之后要做的事只有一件：把请求指到公益站，而不是官方地址。Claude Code 靠两个环境变量，Codex 靠一段 config.toml。下面是两边的最小可用配置。
+
+### Claude Code
+
+两个环境变量就够。BASE_URL 指到站点的 Anthropic 兼容端点，AUTH_TOKEN 填站点给的 key（会以 Bearer 形式发出去，多数公益站认这个而不是 x-api-key）。
+
+```
+export ANTHROPIC_BASE_URL="https://<站点给的地址>"
+export ANTHROPIC_AUTH_TOKEN="<站点给的 key>"
+export ANTHROPIC_MODEL="claude-opus-5"   # 拉不到模型列表时手动指定
+
+claude
+```
+
+想固定下来就写进 shell 配置，或者放进 ~/.claude/settings.json 的 env 块。别把 key 提交进仓库。
+
+### Codex
+
+Codex 走自定义 provider：在 ~/.codex/config.toml 里声明一个 provider，key 用 env_key 指向环境变量名，不直接写在文件里。
+
+```
+model = "gpt-5.6"
+model_provider = "relay"
+
+[model_providers.relay]
+name = "relay"
+base_url = "https://<站点给的地址>/v1"
+env_key = "RELAY_API_KEY"
+wire_api = "chat"
+```
+
+然后 export RELAY_API_KEY="<站点给的 key>"。wire_api 先试 chat —— 公益站转出来的多数只是 chat completions，responses 那套接口不一定有。
+
+### 常见坑
+
+- base_url 结尾要不要 /v1，看端点类型：Anthropic 兼容的一般不带（Claude Code 自己会拼 /v1/messages），OpenAI 兼容的一般要带。填错的表现是 404，不是 401 —— 按状态码区分是配置错还是 key 错。
+- 模型名照站点给的抄。拉取模型列表失败很常见，取不到就从站点的模型列表里复制原始字符串手填，大小写和连字符别自己改。
+- 标了「只支持 Claude Code」的站不要接 Codex。它只转了 Anthropic 那套接口，接上只会拿到一串报错。
+- 401 / 403 通常是 key 写错或额度用完，429 是站点在限流 —— 后者换一个站就好，别反复重试。
+- key 不要写进仓库，也不要写进会被提交的配置文件。用环境变量，或者站点支持的话用系统钥匙串。
+
+## 常见问题
+
+### GPT-6.1 Sol / GPT-6.3 Astra 在哪些公益站可用？
+
+当前清单中，ChatflowsAI（ai.chatflowsai.com）、OmniAI（sub.omniai.cc）、12ZX API（api.12zx.net）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益、每天签到送 $100 额度。具体模型 ID 和可用时段以各站点控制台显示为准。
+
+### 哪些公益站支持新账号注册和每日签到领额度？
+
+ChatflowsAI 和 OmniAI 开放新账号注册且支持每日签到（同时分别标注注册送 $200 / $1000）；12ZX API 与 OpenMinds 也支持新账号注册和每日签到（需邮箱验证与人机验证）。AgentRouter 要求 2026 年前注册的 GitHub 老账号，每日重登可签到领 25 额度。
+
+### 这么多公益站，到底该挑哪个？
+
+先排除不符合自己账号和工具条件的站：AgentRouter 需要 2026 年前注册的 GitHub 老账号，Claude Code 和 Codex 都能接；ChatflowsAI、OmniAI、12ZX API、OpenMinds 新账号可注册，标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益、每天签到送 $100 额度。
+
+### AI 公益站是什么？和官方 API 有什么区别？
+
+公益站是第三方搭的 API 中转服务，把 Claude、GPT 这类模型的接口转出来给人用，通常注册就送一笔额度。区别在于它不是官方渠道：额度由站方发放，倍率、赠额和邀请规则由站方定，站点也可能随时改规则、限流或关停。好处是有免费额度、不需要国外支付方式。
+
+### 注册即得的额度能用多久？
+
+取决于你的用量，没法给准数。额度是按 token 计费扣的，用 Claude Code 跑长上下文的活消耗很快，几十美元的赠额可能几天就见底。清单里几家有每日签到能补一点，具体数额写在各张卡片的「使用提示」里。
+
+### 这些公益站能用在 Claude Code 或 Codex 里吗？怎么配？
+
+可以，它们提供的是兼容接口。Claude Code 设两个环境变量就行：ANTHROPIC_BASE_URL 指到站点地址，ANTHROPIC_AUTH_TOKEN 填站点给的 key。Codex 要在 ~/.codex/config.toml 里加一个自定义 provider，用 base_url 和 env_key 两个字段。页面上「配置方法」那一节有可以直接抄的最小配置和几个常见坑。标了「只支持 Claude Code」的站点不要拿去接 Codex。
+
+### 用公益站安全吗？可以拿来跑公司代码吗？
+
+公益站能看到你发过去的全部请求内容。涉密代码、生产环境凭据、客户数据不要经第三方中转，这跟用哪一家无关。个人项目、开源代码、写 demo 这类无所谓。
+
+### 站点突然用不了了怎么办？
+
+按「随时可能停」来规划，别把某一家当唯一的路，手上多备一两个入口。充值、封号、限流这类站点自身的问题只能找站点的支持渠道，本页只做信息汇总。实测记录超过三个月页面会挂出提示。
+
+### 注册完了，为什么后台余额是 0 / 看不到赠额？
+
+多数公益站的额度是在登录那一刻结算的，注册完立刻看常常是 $0。先退出登录再重新登录一次，赠额一般就到账了；有的站还要在控制台手动点一次「领取」或「签到」额度才生效。刷新几次仍是 0，再去站点的公告或支持渠道确认，别急着重复注册。
+
+### Claude Code / Codex 报 401 Unauthorized 怎么排查？
+
+401 是鉴权没过，跟地址填没填对是两回事——地址错通常报 404。按这个顺序查：① key 有没有复制全（末尾少一位就会 401）；② 赠额是不是已经用完；③ 用的模型名在这个站点的可用清单里吗，不在也可能被拒；④ 少数站认的是 x-api-key 而不是 Bearer，换一种试。403 同理，多半是额度或权限；429 则是限流，不是 key 的问题，换个站或等一会儿。
+
+### 请求返回 400 / content blocked 是怎么回事？
+
+这不是你配置错了，是站点上游做了内容或语言风控。常见于提示词里混入了它不放行的语言，或触发了上游的敏感内容拦截。换一种表达、把语言统一成中文或英文再试；反复触发就说明这个站的上游管得严，换一个站更省事。
+
+### 用过公益站之后，怎么切回官方 Claude 订阅？
+
+Claude Code 里环境变量的优先级高于订阅登录，所以只要设了 ANTHROPIC_BASE_URL，它就一直走公益站。想切回官方就把这几个变量取消掉：unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_MODEL，然后重开一个终端。如果是写进了 shell 配置或 ~/.claude/settings.json 的 env 块，要去那里删掉对应行，光在当前终端 unset 下次开机又会回来。
+
+### 国内不挂梯子能用这些公益站吗？
+
+看具体站点。有的站自带国内可直连的镜像域名，有的必须科学上网，卡片的「须知」里标了「需要科学上网」的就是后者。镜像地址各站不一样、也经常换，本页不写死——以站点自己的公告为准，填错镜像地址反而会扣费或连不上。
+
+## 备用入口：官方与平台免费层
+
+公益站之外，也可以查看模型厂商或平台的免费层。它们并不都提供相同模型，也不都由模型厂商直接运营（例如 OpenRouter 是聚合平台）。可用地区、数据政策、额度和限流规则请逐项核对，不保证长期免费或随时可用。
+
+- **Google AI Studio**（https://aistudio.google.com/）：Gemini 系列，免费额度大、上下文长，提供 OpenAI 兼容端点。
+- **Groq**（https://console.groq.com/）：推理速度极快的免费层，OpenAI 兼容，适合要低延迟的场景。
+- **OpenRouter**（https://openrouter.ai/）：聚合多家模型，有一批标 :free 的免费模型，一个 key 全用。
+- **Cloudflare Workers AI**（https://developers.cloudflare.com/workers-ai/）：每天有免费额度，跑在边缘节点，适合接进自己的应用。
+- **ModelScope 魔搭（阿里）**（https://modelscope.cn/）：国内直连、免梯子，每日有免费调用额度，模型偏国产。
+- **智谱开放平台（GLM）**（https://open.bigmodel.cn/）：GLM 系列有免费模型，国内直连，中文场景强。
+
+更全的官方免费额度目录（含数十家 provider）见 itsfree.ai。（https://itsfree.ai/）
+
+## English Summary
+
+AI Relay Directory compares free API credits, daily check-in bonuses, model coverage, signup rules, and dated HTTP checks for third-party relays used with Claude Code and Codex.
+
+- Chinese (default): https://yidasanqian.github.io/ai-relay-list/ | Setup: https://yidasanqian.github.io/ai-relay-list/guide.html | Explainer: https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay.html | Troubleshooting: https://yidasanqian.github.io/ai-relay-list/troubleshooting.html
+- English: https://yidasanqian.github.io/ai-relay-list/index-en.html | Setup: https://yidasanqian.github.io/ai-relay-list/guide-en.html | Explainer: https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay-en.html | Troubleshooting: https://yidasanqian.github.io/ai-relay-list/troubleshooting-en.html
+- Russian: https://yidasanqian.github.io/ai-relay-list/index-ru.html | Setup: https://yidasanqian.github.io/ai-relay-list/guide-ru.html | Explainer: https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay-ru.html | Troubleshooting: https://yidasanqian.github.io/ai-relay-list/troubleshooting-ru.html
+- Health check JSON: https://yidasanqian.github.io/ai-relay-list/status.json
+- Updated: 2026-12-29
+
+- [Free configuration generator](https://yidasanqian.github.io/ai-relay-list/index-en.html#generator)
+- [Frequently asked questions](https://yidasanqian.github.io/ai-relay-list/index-en.html#faq)
+
+## Краткое описание (RU)
+
+Каталог бесплатных AI-прокси (шлюзов API) для Claude Code и Codex: бонусы при регистрации, ежедневный чек-ин ($100), модели GPT-6.1 Sol / GPT-6.3 Astra, условия регистрации и результаты проверок доступности.
+
+- Китайская версия (основная): https://yidasanqian.github.io/ai-relay-list/
+- Английская версия: https://yidasanqian.github.io/ai-relay-list/index-en.html
+- Русская версия: https://yidasanqian.github.io/ai-relay-list/index-ru.html
+- Инструкция по настройке (RU): https://yidasanqian.github.io/ai-relay-list/guide-ru.html
+- Что такое AI-прокси (RU): https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay-ru.html
+- Разбор ошибок 401/403/404/429/400 (RU): https://yidasanqian.github.io/ai-relay-list/troubleshooting-ru.html
+- JSON проверки доступности: https://yidasanqian.github.io/ai-relay-list/status.json
+- [Бесплатный генератор конфигураций](https://yidasanqian.github.io/ai-relay-list/index-ru.html#generator)
+- [Частые вопросы](https://yidasanqian.github.io/ai-relay-list/index-ru.html#faq)
+- Дата обновления: 2026-12-29
