@@ -74,44 +74,44 @@
 
 | 站点 | 域名 | 额度与签到 | 记录中的模型 | 注册条件 | 连通检测 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatflowsAI | ai.chatflowsai.com | 注册送 $200 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6 Astra | 需邀请码，或用 Telegram 登录建号 | HTTP 200 · 154 ms (2026-12-29) | 2026-12-20 |
-| OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 需邀请码（Telegram 官方机器人领取） | HTTP 200 · 176 ms (2026-12-29) | 2026-12-20 |
-| OpenMinds | openminds.one | 完全公益，每天签到送 $100 额度 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 188 ms (2026-12-29) | 2026-12-20 |
+| ChatflowsAI | ai.chatflowsai.com | 注册送 $200 · 完全公益，每日签到首签 +$20、连签每天 +$1 | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6 Astra | 需邀请码，或用 Telegram 登录建号 | HTTP 200 · 154 ms (2026-12-29) | 2026-12-29 |
+| OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭） | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 需邀请码（Telegram 官方机器人领取） | HTTP 200 · 176 ms (2026-12-29) | 2026-12-29 |
+| OpenMinds | openminds.one | 完全公益，每日额度补满至 $200 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 188 ms (2026-12-29) | 2026-12-29 |
 | FreeGG | freegg.app | GitHub 注册即得 $70 额度 · 每日自动补齐 | gpt-6.1-sol | GitHub 登录注册 |  | 2026-12-29 |
-| JarvisAI | jarvisai.to | 邮箱注册 · 每日签到领额度 | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | 邮箱注册（需邮箱验证码，邀请码可选） |  | 2026-12-29 |
+| JarvisAI | jarvisai.to | 邮箱注册 · 每日签到领额度（维护期暂停） | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | 邮箱注册（需邮箱验证码，邀请码可选） |  | 2026-12-29 |
 
 ### ChatflowsAI 公益站
 
 - 状态：列入站点清单
 - 域名：ai.chatflowsai.com
 - 注册条件：需邀请码，或用 Telegram 登录建号
-- 注册赠额：注册送 $200 · 完全公益，每天签到送 $100 额度
+- 注册赠额：注册送 $200 · 完全公益，每日签到首签 +$20、连签每天 +$1
 - 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra、GPT-6 Astra
-- 更新日期：2026-12-20
+- 更新日期：2026-12-29
 - 连通检测：HTTP 200 · 154 ms · 开放注册（2026-12-29）
-- 须知：完全公益；每天签到送 $100 额度；邮箱注册需邀请码；也可通过 Telegram 机器人建号后登录
+- 须知：完全公益；每日签到首签 +$20，连签每天多 +$1（中午 12:00 重置）；邮箱注册需邀请码；也可通过 Telegram 机器人建号后登录
 
 ### OmniAI 公益站
 
 - 状态：列入站点清单
 - 域名：sub.omniai.cc
 - 注册条件：需邀请码（Telegram 官方机器人领取）
-- 注册赠额：注册送 $1000 · 完全公益，每天签到送 $100 额度
+- 注册赠额：注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭）
 - 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra、GPT-6.2 Astra
-- 更新日期：2026-12-20
+- 更新日期：2026-12-29
 - 连通检测：HTTP 200 · 176 ms · 开放注册（2026-12-29）
-- 须知：完全公益；每天签到送 $100 额度；邀请码需向 Telegram 官方机器人领取（要加入官方频道和语言群）
+- 须知：完全公益；签到首签 $288、连签每天多 +$10，2026-12-29 实测暂时关闭；邀请码需向 Telegram 官方机器人领取（要加入官方频道和语言群）
 
 ### OpenMinds 公益站
 
 - 状态：列入站点清单
 - 域名：openminds.one
 - 注册条件：注册即可用（需常用邮箱验证）
-- 注册赠额：完全公益，每天签到送 $100 额度
+- 注册赠额：完全公益，每日额度补满至 $200
 - 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra
-- 更新日期：2026-12-20
+- 更新日期：2026-12-29
 - 连通检测：HTTP 200 · 188 ms · 开放注册（2026-12-29）
-- 须知：完全公益；每天签到送 $100 额度；需常用邮箱验证和人机验证；站点协议允许将授权的请求与结果用于模型训练及商业化，请勿提交敏感内容
+- 须知：完全公益；每日额度补满至 $200；需常用邮箱验证和人机验证；站点协议允许将授权的请求与结果用于模型训练及商业化，请勿提交敏感内容
 - 使用提示：接口地址为 https://openminds.one/v1；会话上下文上限 32 万 token，站内提供 Codex 自动压缩教程。
 
 ### FreeGG 公益站
@@ -130,11 +130,11 @@
 - 状态：列入站点清单
 - 域名：jarvisai.to
 - 注册条件：邮箱注册（需邮箱验证码，邀请码可选）
-- 注册赠额：邮箱注册 · 每日签到领额度
+- 注册赠额：邮箱注册 · 每日签到领额度（维护期暂停）
 - 邀请奖励：好友通过链接注册并完成首次签到，双方各得 $200；好友首次充值后邀请人再得 $200。
 - 记录中的模型：gpt-5.6-sol、gpt-5.6-terra、gpt-5.6-luna
 - 更新日期：2026-12-29
-- 须知：每日签到基础 $10，连签每日 +$2、上限 +$40，最高 $50/天；另有战甲补给箱：当日消耗达标可开箱领额度；接口地址 https://jarvisai.to/v1，站内提供 Codex 配置教程
+- 须知：2026-12-29 实测维护期签到/补给暂停、下月初恢复、连签冻结；恢复后每日签到金额以页面为准；另有战甲补给箱：当日消耗达标可开箱领额度（维护期一并暂停）；接口地址 https://jarvisai.to/v1，站内提供 Codex 配置教程
 
 ## 配置方法
 
@@ -183,15 +183,15 @@ wire_api = "chat"
 
 ### GPT-6.1 Sol / GPT-6.3 Astra 在哪些公益站可用？
 
-当前清单中，ChatflowsAI（ai.chatflowsai.com）、OmniAI（sub.omniai.cc）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益、每天签到送 $100 额度。具体模型 ID 和可用时段以各站点控制台显示为准。
+当前清单中，ChatflowsAI（ai.chatflowsai.com）、OmniAI（sub.omniai.cc）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益；签到口径各异：ChatflowsAI 首签 +$20、连签每天 +$1，OmniAI 首签 $288（2026-12-29 实测暂时关闭），OpenMinds 每日额度补满至 $200。具体模型 ID 和可用时段以各站点控制台显示为准。
 
 ### 哪些公益站支持新账号注册和每日签到领额度？
 
-ChatflowsAI 和 OmniAI 开放新账号注册且支持每日签到（同时分别标注注册送 $200 / $1000）；OpenMinds 也支持新账号注册和每日签到（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册、每日签到领额度。
+ChatflowsAI 开放新账号注册、每日签到首签 +$20（连签每天 +$1，标注注册送 $200）；OmniAI 需邀请码注册，签到首签 $288 但 2026-12-29 实测暂时关闭（标注注册送 $1000）；OpenMinds 支持新账号注册、每日额度补满至 $200（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册，2026-12-29 实测维护期签到暂停、下月初恢复。
 
 ### 这么多公益站，到底该挑哪个？
 
-先看注册条件和工具：ChatflowsAI、OmniAI 需邀请码或用 Telegram 建号，OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 ChatflowsAI、OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益、每天签到送 $100 额度。
+先看注册条件和工具：ChatflowsAI、OmniAI 需邀请码或用 Telegram 建号，OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 ChatflowsAI、OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益，签到/补满口径见各卡片（ChatflowsAI 首签 +$20，OmniAI 首签 $288 但实测暂时关闭，OpenMinds 每日补满至 $200）。
 
 ### AI 公益站是什么？和官方 API 有什么区别？
 
@@ -261,7 +261,7 @@ AI Relay Directory compares free API credits, daily check-in bonuses, model cove
 
 ## Краткое описание (RU)
 
-Каталог бесплатных AI-прокси (шлюзов API) для Claude Code и Codex: бонусы при регистрации, ежедневный чек-ин ($100), модели GPT-6.1 Sol / GPT-6.3 Astra, условия регистрации и результаты проверок доступности.
+Каталог бесплатных AI-прокси (шлюзов API) для Claude Code и Codex: бонусы при регистрации, ежедневный чек-ин и пополнение квоты, модели GPT-6.1 Sol / GPT-6.3 Astra, условия регистрации и результаты проверок доступности.
 
 - Китайская версия (основная): https://yidasanqian.github.io/ai-relay-list/
 - Английская версия: https://yidasanqian.github.io/ai-relay-list/index-en.html

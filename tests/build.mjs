@@ -89,18 +89,18 @@ for (const relay of listed.filter(relay => !relay.verifiedAt)) {
   assert.ok(htmlRu.includes(esc(relay.aff)), `${relay.id}: Russian signup link is retained`);
 }
 const englishClaims = {
-  chatflowsai: "$200 signup credit · Free community relay, $100 daily check-in credit",
-  omniai: "$1,000 signup credit · Free community relay, $100 daily check-in credit",
-  openminds: "Free community relay · $100 daily check-in credit",
+  chatflowsai: "$200 signup credit · Free community relay, first check-in +$20, +$1 per streak day",
+  omniai: "$1,000 signup credit · Free community relay, first check-in $288 (temporarily closed when tested 2026-12-29)",
+  openminds: "Free community relay · daily quota refilled to $200",
   freegg: "$70 credit on GitHub signup · daily auto top-up",
-  jarvisai: "Email signup · daily check-in credits",
+  jarvisai: "Email signup · daily check-in credits (paused for maintenance)",
 };
 const russianClaims = {
-  chatflowsai: "$200 при регистрации · Бесплатный сервис, $100 за ежедневный чек-ин",
-  omniai: "$1,000 при регистрации · Бесплатный сервис, $100 за ежедневный чек-ин",
-  openminds: "Бесплатный сервис · $100 за ежедневный чек-ин",
+  chatflowsai: "$200 при регистрации · Бесплатный сервис, первый чек-ин +$20, +$1 за каждый день серии",
+  omniai: "$1,000 при регистрации · Бесплатный сервис, первый чек-ин $288 (при проверке 2026-12-29 временно закрыт)",
+  openminds: "Бесплатный сервис · ежедневная квота пополняется до $200",
   freegg: "$70 при регистрации через GitHub · ежедневное автопополнение",
-  jarvisai: "Регистрация по email · ежедневный чек-ин",
+  jarvisai: "Регистрация по email · ежедневный чек-ин (пауза на обслуживание)",
 };
 for (const relay of listed.filter(relay => !relay.verifiedAt)) {
   assert.ok(htmlEn.includes(englishClaims[relay.id]), `${relay.id}: English promotional text is shown`);
