@@ -27,7 +27,7 @@ export const SITE = {
   // 标题突出具体用途与关键检索词；日期与在线状态由构建和每日自动检测更新。
   title: "AI 公益站清单：免费 API 额度、每日签到与 Claude Code / Codex 一键配置",
   description:
-    "免外卡可用！汇总 OmniAI、OpenMinds、FreeGG、JarvisAI 4 个 AI 公益站的注册赠额、每日签到/额度补满、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
+    "免外卡可用！汇总 OmniAI、OpenMinds、JarvisAI 3 个 AI 公益站的注册赠额、每日签到/额度补满、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
   keywords: [
     "公益站",
     "公益站大全",
@@ -57,7 +57,6 @@ export const SITE = {
     "每日签到 API 额度",
     "OmniAI",
     "OpenMinds",
-    "FreeGG",
     "JarvisAI",
     "GPT-6.1 Sol",
     "GPT-6.3 Astra",
@@ -140,20 +139,6 @@ export const RELAYS = [
     updatedAt: "2026-12-29",
   },
 
-  {
-    id: "freegg",
-    name: "FreeGG 公益站",
-    host: "freegg.app",
-    aff: "https://freegg.app/sign-up?aff=ID9j",
-    signup: "GitHub 注册即得 $70 额度 · 每日自动补齐",
-    invite: "通过邀请链接注册，双方各得 $20 额度。",
-    models: ["gpt-6.1-sol"],
-    eligibility: "GitHub 登录注册",
-    newAccountOk: true,
-    fit: "适合有 GitHub 账号、想免签到自动补额度的人",
-    notes: ["无手动签到：余额不足时次日自动补齐（新用户邀请注册补至 $20，老用户补至 $50）", "邀请人数越多，每日用量上限越高", "接口地址 https://freegg.app/v1，兼容 OpenAI 与 Anthropic 端点"],
-    updatedAt: "2026-12-29",
-  },
   {
     id: "jarvisai",
     name: "JarvisAI 公益站",
@@ -258,11 +243,11 @@ export const FAQ = [
   },
   {
     q: "哪些公益站支持新账号注册和每日签到领额度？",
-    a: "OmniAI 需邀请码注册，签到首签 $288 但 2026-12-29 实测暂时关闭（标注注册送 $1000）；OpenMinds 支持新账号注册、每日额度补满至 $200（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册，2026-12-29 实测维护期签到暂停、下月初恢复。",
+    a: "OmniAI 需邀请码注册，签到首签 $288 但 2026-12-29 实测暂时关闭（标注注册送 $1000）；OpenMinds 支持新账号注册、每日额度补满至 $200（需邮箱验证与人机验证）；JarvisAI 邮箱注册，2026-12-29 实测维护期签到暂停、下月初恢复。",
   },
   {
     q: "这么多公益站，到底该挑哪个？",
-    a: "先看注册条件和工具：OmniAI 需邀请码（Telegram 官方机器人领取），OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益，签到/补满口径见各卡片（OmniAI 首签 $288 但实测暂时关闭，OpenMinds 每日补满至 $200）。",
+    a: "先看注册条件和工具：OmniAI 需邀请码（Telegram 官方机器人领取），OpenMinds 邮箱注册，JarvisAI 邮箱注册；其中 OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益，签到/补满口径见各卡片（OmniAI 首签 $288 但实测暂时关闭，OpenMinds 每日补满至 $200）。",
   },
   {
     q: "AI 公益站是什么？和官方 API 有什么区别？",
