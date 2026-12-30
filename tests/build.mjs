@@ -89,14 +89,12 @@ for (const relay of listed.filter(relay => !relay.verifiedAt)) {
   assert.ok(htmlRu.includes(esc(relay.aff)), `${relay.id}: Russian signup link is retained`);
 }
 const englishClaims = {
-  chatflowsai: "$200 signup credit · Free community relay, first check-in +$20, +$1 per streak day",
   omniai: "$1,000 signup credit · Free community relay, first check-in $288 (temporarily closed when tested 2026-12-29)",
   openminds: "Free community relay · daily quota refilled to $200",
   freegg: "$70 credit on GitHub signup · daily auto top-up",
   jarvisai: "Email signup · daily check-in credits (paused for maintenance)",
 };
 const russianClaims = {
-  chatflowsai: "$200 при регистрации · Бесплатный сервис, первый чек-ин +$20, +$1 за каждый день серии",
   omniai: "$1,000 при регистрации · Бесплатный сервис, первый чек-ин $288 (при проверке 2026-12-29 временно закрыт)",
   openminds: "Бесплатный сервис · ежедневная квота пополняется до $200",
   freegg: "$70 при регистрации через GitHub · ежедневное автопополнение",
@@ -138,7 +136,7 @@ for (const relay of RELAYS) {
 }
 for (const step of SETUP.steps) assert.ok(html.includes(esc(step.code)), "Preserve API setup code verbatim");
 for (const section of GUIDE.sections.filter(section => section.code)) assert.ok(read(GUIDE.slug).includes(esc(section.code)));
-assert.equal((sitemap.match(/<loc>/g) || []).length, 48);
+assert.equal((sitemap.match(/<loc>/g) || []).length, 45);
 assert.ok(read("feed.xml").includes("<rss version=\"2.0\""), "RSS feed generated");
 for (const g of SUBPAGE_GROUPS) {
   for (const [lang, page] of Object.entries(g.pages)) {

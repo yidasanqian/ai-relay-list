@@ -13,7 +13,7 @@ export const SITE = {
   repo: "https://github.com/yidasanqian/ai-relay-list",
   /* 内容有实质改动时手动改成当天日期。sitemap 的 lastmod、llms.txt 的「最近更新」、
      结构化数据的 dateModified 都取它和各站实测日期里较晚的那个，不再随构建日期乱跳。 */
-  updated: "2026-12-29",
+  updated: "2026-12-30",
   published: "2026-09-04",
   author: "https://github.com/yidasanqian",
   authorName: "yidasanqian",
@@ -27,7 +27,7 @@ export const SITE = {
   // 标题突出具体用途与关键检索词；日期与在线状态由构建和每日自动检测更新。
   title: "AI 公益站清单：免费 API 额度、每日签到与 Claude Code / Codex 一键配置",
   description:
-    "免外卡可用！汇总 ChatflowsAI、OmniAI、OpenMinds、FreeGG、JarvisAI 5 个 AI 公益站的注册赠额、每日签到/额度补满、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
+    "免外卡可用！汇总 OmniAI、OpenMinds、FreeGG、JarvisAI 4 个 AI 公益站的注册赠额、每日签到/额度补满、GPT-6.1 Sol / GPT-6.3 Astra 支持与在线率检测，附一键配置生成器和 Claude Code / Codex / Cline / OpenCode / Cursor / Gemini CLI 教程。",
   keywords: [
     "公益站",
     "公益站大全",
@@ -55,7 +55,6 @@ export const SITE = {
     "Sub2API 中转站",
     "API 中转配置生成器",
     "每日签到 API 额度",
-    "ChatflowsAI",
     "OmniAI",
     "OpenMinds",
     "FreeGG",
@@ -107,19 +106,6 @@ export const SITE = {
 --------------------------------------------------------------------------- */
 
 export const RELAYS = [
-  {
-    id: "chatflowsai",
-    name: "ChatflowsAI 公益站",
-    host: "ai.chatflowsai.com",
-    aff: "https://ai.chatflowsai.com/register?aff=YLK5JWV9LAUU",
-    signup: "注册送 $200 · 完全公益，每日签到首签 +$20、连签每天 +$1",
-    models: ["GPT-6.1 Sol", "GPT-6.3 Astra", "GPT-6 Astra"],
-    eligibility: "需邀请码，或用 Telegram 登录建号",
-    newAccountOk: true,
-    fit: "适合没有 GitHub 老账号、需要 GPT-6.1 Sol / GPT-6.3 Astra 的人",
-    notes: ["完全公益", "每日签到首签 +$20，连签每天多 +$1（中午 12:00 重置）", "邮箱注册需邀请码；也可通过 Telegram 机器人建号后登录"],
-    updatedAt: "2026-12-29",
-  },
   {
     id: "omniai",
     name: "OmniAI 公益站",
@@ -268,15 +254,15 @@ export const RISKS = {
 export const FAQ = [
   {
     q: "GPT-6.1 Sol / GPT-6.3 Astra 在哪些公益站可用？",
-    a: "当前清单中，ChatflowsAI（ai.chatflowsai.com）、OmniAI（sub.omniai.cc）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益；签到口径各异：ChatflowsAI 首签 +$20、连签每天 +$1，OmniAI 首签 $288（2026-12-29 实测暂时关闭），OpenMinds 每日额度补满至 $200。具体模型 ID 和可用时段以各站点控制台显示为准。",
+    a: "当前清单中，OmniAI（sub.omniai.cc）和 OpenMinds（openminds.one）均标注支持 GPT-6.1 Sol 与 GPT-6.3 Astra，且为完全公益；签到口径各异：OmniAI 首签 $288（2026-12-29 实测暂时关闭），OpenMinds 每日额度补满至 $200。具体模型 ID 和可用时段以各站点控制台显示为准。",
   },
   {
     q: "哪些公益站支持新账号注册和每日签到领额度？",
-    a: "ChatflowsAI 开放新账号注册、每日签到首签 +$20（连签每天 +$1，标注注册送 $200）；OmniAI 需邀请码注册，签到首签 $288 但 2026-12-29 实测暂时关闭（标注注册送 $1000）；OpenMinds 支持新账号注册、每日额度补满至 $200（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册，2026-12-29 实测维护期签到暂停、下月初恢复。",
+    a: "OmniAI 需邀请码注册，签到首签 $288 但 2026-12-29 实测暂时关闭（标注注册送 $1000）；OpenMinds 支持新账号注册、每日额度补满至 $200（需邮箱验证与人机验证）。FreeGG 无手动签到、每日自动补齐余额；JarvisAI 邮箱注册，2026-12-29 实测维护期签到暂停、下月初恢复。",
   },
   {
     q: "这么多公益站，到底该挑哪个？",
-    a: "先看注册条件和工具：ChatflowsAI、OmniAI 需邀请码或用 Telegram 建号，OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 ChatflowsAI、OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益，签到/补满口径见各卡片（ChatflowsAI 首签 +$20，OmniAI 首签 $288 但实测暂时关闭，OpenMinds 每日补满至 $200）。",
+    a: "先看注册条件和工具：OmniAI 需邀请码（Telegram 官方机器人领取），OpenMinds 邮箱注册，FreeGG 用 GitHub 登录，JarvisAI 邮箱注册；其中 OmniAI、OpenMinds 标注支持 GPT-6.1 Sol / GPT-6.3 Astra，且完全公益，签到/补满口径见各卡片（OmniAI 首签 $288 但实测暂时关闭，OpenMinds 每日补满至 $200）。",
   },
   {
     q: "AI 公益站是什么？和官方 API 有什么区别？",

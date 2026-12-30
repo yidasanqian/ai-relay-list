@@ -90,7 +90,7 @@ with sync_playwright() as p:
     assert "https://openminds.one/v1" in page.locator("#gen-config").inner_text()
     assert "$env:RELAY_API_KEY" in page.locator("#gen-config").inner_text()
     assert "curl.exe" in page.locator("#gen-curl").inner_text()
-    for extra in ["relay-openminds.html", "relay-chatflowsai-en.html", "client-cline-ru.html", "model-gpt-6-1-sol.html"]:
+    for extra in ["relay-openminds.html", "relay-omniai-en.html", "client-cline-ru.html", "model-gpt-6-1-sol.html"]:
         page.goto(URL + "/" + extra, wait_until="networkidle")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"overflow {extra}"
         assert page.locator("h1").count() == 1
