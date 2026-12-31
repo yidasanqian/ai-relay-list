@@ -14,9 +14,9 @@
 <!-- RELAYS:START -->
 | 站点 | 状态 | 域名 | 倍率 | 赠额记录 | 模型记录 | 连通检测 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [OmniAI 公益站](https://sub.omniai.cc/register?aff=722f60ad348a) | 已收录 | `sub.omniai.cc` |  | 注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭） | GPT-6.1 Sol、GPT-6.3 Astra、GPT-6.2 Astra | 异常 (2026-12-30) | 2026-12-29 |
-| [OpenMinds 公益站](https://openminds.one/register?aff=VR99GEZCLZ46) | 已收录 | `openminds.one` |  | 完全公益，每日额度补满至 $200 | GPT-6.1 Sol、GPT-6.3 Astra | HTTP 200 · 80ms (2026-12-30) | 2026-12-29 |
-| [JarvisAI 公益站](https://jarvisai.to/register?aff=YHTXF6N3RVG7) | 已收录 | `jarvisai.to` |  | 邮箱注册 · 每日签到领额度（维护期暂停） | gpt-5.6-sol、gpt-5.6-terra、gpt-5.6-luna | HTTP 200 · 99ms (2026-12-30) | 2026-12-29 |
+| [OmniAI 公益站](https://sub.omniai.cc/register?aff=722f60ad348a) | 已收录 | `sub.omniai.cc` |  | 注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭） | GPT-6.1 Sol、GPT-6.3 Astra、GPT-6.2 Astra | 异常 (2026-12-31) | 2026-12-29 |
+| [OpenMinds 公益站](https://openminds.one/register?aff=VR99GEZCLZ46) | 已收录 | `openminds.one` |  | 完全公益，每日额度补满至 $200 | GPT-6.1 Sol、GPT-6.3 Astra | HTTP 200 · 344ms (2026-12-31) | 2026-12-29 |
+| [JarvisAI 公益站](https://jarvisai.to/register?aff=YHTXF6N3RVG7) | 已收录 | `jarvisai.to` |  | 邮箱注册 · 每日签到领额度（维护期暂停） | gpt-5.6-sol、gpt-5.6-terra、gpt-5.6-luna | HTTP 200 · 191ms (2026-12-31) | 2026-12-29 |
 <!-- RELAYS:END -->
 
 上面的表格由 `node build.mjs` 从 `data.js` 生成，不要手改。
