@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-31T07:58:14.898Z",
-  "checkedDate": "2026-12-31",
+  "checkedAt": "2027-01-01T08:21:51.574Z",
+  "checkedDate": "2027-01-01",
   "stations": {
     "omniai": {
       "host": "sub.omniai.cc",
       "reachable": false,
       "httpStatus": 403,
-      "latencyMs": 234,
+      "latencyMs": 263,
       "registrationOpen": true,
       "checkinEnabled": true,
       "apiType": "sub2api",
       "error": null,
-      "uptime30d": 50,
+      "uptime30d": 40,
       "avgLatencyMs": 619,
       "history": [
         {
@@ -37,6 +37,12 @@
           "reachable": false,
           "httpStatus": 403,
           "latencyMs": 234
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": false,
+          "httpStatus": 403,
+          "latencyMs": 263
         }
       ]
     },
@@ -50,7 +56,7 @@
       "apiType": "sub2api",
       "error": null,
       "uptime30d": 100,
-      "avgLatencyMs": 415,
+      "avgLatencyMs": 401,
       "history": [
         {
           "date": "2026-12-20",
@@ -75,6 +81,12 @@
           "reachable": true,
           "httpStatus": 200,
           "latencyMs": 344
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "latencyMs": 344
         }
       ]
     },
@@ -82,13 +94,13 @@
       "host": "jarvisai.to",
       "reachable": true,
       "httpStatus": 200,
-      "latencyMs": 191,
+      "latencyMs": 175,
       "registrationOpen": true,
       "checkinEnabled": true,
       "apiType": "sub2api",
       "error": null,
       "uptime30d": 100,
-      "avgLatencyMs": 145,
+      "avgLatencyMs": 155,
       "history": [
         {
           "date": "2026-12-30",
@@ -101,6 +113,12 @@
           "reachable": true,
           "httpStatus": 200,
           "latencyMs": 191
+        },
+        {
+          "date": "2027-01-01",
+          "reachable": true,
+          "httpStatus": 200,
+          "latencyMs": 175
         }
       ]
     }
