@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2027-01-01T08:21:51.574Z",
-  "checkedDate": "2027-01-01",
+  "checkedAt": "2027-01-02T07:45:26.421Z",
+  "checkedDate": "2027-01-02",
   "stations": {
     "omniai": {
       "host": "sub.omniai.cc",
       "reachable": false,
       "httpStatus": 403,
-      "latencyMs": 263,
+      "latencyMs": 145,
       "registrationOpen": true,
       "checkinEnabled": true,
       "apiType": "sub2api",
       "error": null,
-      "uptime30d": 40,
+      "uptime30d": 33.3,
       "avgLatencyMs": 619,
       "history": [
         {
@@ -43,6 +43,12 @@
           "reachable": false,
           "httpStatus": 403,
           "latencyMs": 263
+        },
+        {
+          "date": "2027-01-02",
+          "reachable": false,
+          "httpStatus": 403,
+          "latencyMs": 145
         }
       ]
     },
@@ -50,13 +56,13 @@
       "host": "openminds.one",
       "reachable": true,
       "httpStatus": 200,
-      "latencyMs": 344,
+      "latencyMs": 144,
       "registrationOpen": true,
       "checkinEnabled": true,
       "apiType": "sub2api",
       "error": null,
       "uptime30d": 100,
-      "avgLatencyMs": 401,
+      "avgLatencyMs": 358,
       "history": [
         {
           "date": "2026-12-20",
@@ -87,6 +93,12 @@
           "reachable": true,
           "httpStatus": 200,
           "latencyMs": 344
+        },
+        {
+          "date": "2027-01-02",
+          "reachable": true,
+          "httpStatus": 200,
+          "latencyMs": 144
         }
       ]
     },
@@ -94,13 +106,13 @@
       "host": "jarvisai.to",
       "reachable": true,
       "httpStatus": 200,
-      "latencyMs": 175,
+      "latencyMs": 186,
       "registrationOpen": true,
       "checkinEnabled": true,
       "apiType": "sub2api",
       "error": null,
       "uptime30d": 100,
-      "avgLatencyMs": 155,
+      "avgLatencyMs": 163,
       "history": [
         {
           "date": "2026-12-30",
@@ -119,6 +131,12 @@
           "reachable": true,
           "httpStatus": 200,
           "latencyMs": 175
+        },
+        {
+          "date": "2027-01-02",
+          "reachable": true,
+          "httpStatus": 200,
+          "latencyMs": 186
         }
       ]
     }

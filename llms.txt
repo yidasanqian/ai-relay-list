@@ -54,8 +54,8 @@
 - [GPT-6.3 Astra](https://yidasanqian.github.io/ai-relay-list/model-gpt-6-3-astra.html)
 - [DeepSeek V4.1 Flash / Opus 5.5](https://yidasanqian.github.io/ai-relay-list/model-deepseek-v4-1-flash.html)
 
-最近更新：2027-01-01
-最近连通检测：2027-01-01
+最近更新：2027-01-02
+最近连通检测：2027-01-02
 
 ## 收录标准与免责
 
@@ -72,9 +72,9 @@
 
 | 站点 | 域名 | 额度与签到 | 记录中的模型 | 注册条件 | 连通检测 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- |
-| OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭） | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 需邀请码（Telegram 官方机器人领取） | error (2027-01-01) | 2026-12-29 |
-| OpenMinds | openminds.one | 完全公益，每日额度补满至 $200 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 344 ms (2027-01-01) | 2026-12-29 |
-| JarvisAI | jarvisai.to | 邮箱注册 · 每日签到领额度（维护期暂停） | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | 邮箱注册（需邮箱验证码，邀请码可选） | HTTP 200 · 175 ms (2027-01-01) | 2026-12-29 |
+| OmniAI | sub.omniai.cc | 注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭） | GPT-6.1 Sol, GPT-6.3 Astra, GPT-6.2 Astra | 需邀请码（Telegram 官方机器人领取） | error (2027-01-02) | 2026-12-29 |
+| OpenMinds | openminds.one | 完全公益，每日额度补满至 $200 | GPT-6.1 Sol, GPT-6.3 Astra | 注册即可用（需常用邮箱验证） | HTTP 200 · 144 ms (2027-01-02) | 2026-12-29 |
+| JarvisAI | jarvisai.to | 邮箱注册 · 每日签到领额度（维护期暂停） | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | 邮箱注册（需邮箱验证码，邀请码可选） | HTTP 200 · 186 ms (2027-01-02) | 2026-12-29 |
 
 ### OmniAI 公益站
 
@@ -84,7 +84,7 @@
 - 注册赠额：注册送 $1000 · 完全公益，签到首签 $288（2026-12-29 实测暂时关闭）
 - 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra、GPT-6.2 Astra
 - 更新日期：2026-12-29
-- 连通检测：异常（403）（2027-01-01）
+- 连通检测：异常（403）（2027-01-02）
 - 须知：完全公益；签到首签 $288、连签每天多 +$10，2026-12-29 实测暂时关闭；邀请码需向 Telegram 官方机器人领取（要加入官方频道和语言群）
 
 ### OpenMinds 公益站
@@ -95,7 +95,7 @@
 - 注册赠额：完全公益，每日额度补满至 $200
 - 记录中的模型：GPT-6.1 Sol、GPT-6.3 Astra
 - 更新日期：2026-12-29
-- 连通检测：HTTP 200 · 344 ms · 开放注册（2027-01-01）
+- 连通检测：HTTP 200 · 144 ms · 开放注册（2027-01-02）
 - 须知：完全公益；每日额度补满至 $200；需常用邮箱验证和人机验证；站点协议允许将授权的请求与结果用于模型训练及商业化，请勿提交敏感内容
 - 使用提示：接口地址为 https://openminds.one/v1；会话上下文上限 32 万 token，站内提供 Codex 自动压缩教程。
 
@@ -108,7 +108,7 @@
 - 邀请奖励：好友通过链接注册并完成首次签到，双方各得 $200；好友首次充值后邀请人再得 $200。
 - 记录中的模型：gpt-5.6-sol、gpt-5.6-terra、gpt-5.6-luna
 - 更新日期：2026-12-29
-- 连通检测：HTTP 200 · 175 ms · 开放注册（2027-01-01）
+- 连通检测：HTTP 200 · 186 ms · 开放注册（2027-01-02）
 - 须知：2026-12-29 实测维护期签到/补给暂停、下月初恢复、连签冻结；恢复后每日签到金额以页面为准；另有战甲补给箱：当日消耗达标可开箱领额度（维护期一并暂停）；接口地址 https://jarvisai.to/v1，站内提供 Codex 配置教程
 
 ## 配置方法
@@ -229,7 +229,7 @@ AI Relay Directory compares free API credits, daily check-in bonuses, model cove
 - English: https://yidasanqian.github.io/ai-relay-list/index-en.html | Setup: https://yidasanqian.github.io/ai-relay-list/guide-en.html | Explainer: https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay-en.html | Troubleshooting: https://yidasanqian.github.io/ai-relay-list/troubleshooting-en.html
 - Russian: https://yidasanqian.github.io/ai-relay-list/index-ru.html | Setup: https://yidasanqian.github.io/ai-relay-list/guide-ru.html | Explainer: https://yidasanqian.github.io/ai-relay-list/what-is-ai-relay-ru.html | Troubleshooting: https://yidasanqian.github.io/ai-relay-list/troubleshooting-ru.html
 - Health check JSON: https://yidasanqian.github.io/ai-relay-list/status.json
-- Updated: 2027-01-01
+- Updated: 2027-01-02
 
 - [Free configuration generator](https://yidasanqian.github.io/ai-relay-list/index-en.html#generator)
 - [Frequently asked questions](https://yidasanqian.github.io/ai-relay-list/index-en.html#faq)
@@ -247,4 +247,4 @@ AI Relay Directory compares free API credits, daily check-in bonuses, model cove
 - JSON проверки доступности: https://yidasanqian.github.io/ai-relay-list/status.json
 - [Бесплатный генератор конфигураций](https://yidasanqian.github.io/ai-relay-list/index-ru.html#generator)
 - [Частые вопросы](https://yidasanqian.github.io/ai-relay-list/index-ru.html#faq)
-- Дата обновления: 2027-01-01
+- Дата обновления: 2027-01-02
